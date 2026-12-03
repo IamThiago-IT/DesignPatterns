@@ -1,4 +1,4 @@
-import { Button } from './Button';
+import type { Button } from './Button';
 
 export class WindowsButton implements Button {
   render(): string {

@@ -1,4 +1,4 @@
-import { Button } from './Button';
+import type { Button } from './Button';
 
 export class MacButton implements Button {
   render(): string {

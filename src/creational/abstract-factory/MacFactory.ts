@@ -1,6 +1,6 @@
-import { GUIFactory } from './GUIFactory';
-import { Button } from './Button';
-import { Checkbox } from './Checkbox';
+import type { GUIFactory } from './GUIFactory';
+import type { Button } from './Button';
+import type { Checkbox } from './Checkbox';
 import { MacButton } from './MacButton';
 import { MacCheckbox } from './MacCheckbox';
 

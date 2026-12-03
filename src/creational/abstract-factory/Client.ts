@@ -1,4 +1,4 @@
-import { GUIFactory } from './GUIFactory';
+import type { GUIFactory } from './GUIFactory';
 
 export function clientCode(factory: GUIFactory): string[] {
   const button = factory.createButton();
