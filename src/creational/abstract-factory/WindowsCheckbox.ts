@@ -1,4 +1,4 @@
-import { Checkbox } from './Checkbox';
+import type { Checkbox } from './Checkbox';
 
 export class WindowsCheckbox implements Checkbox {
   paint(): string {
